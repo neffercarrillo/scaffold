@@ -13,6 +13,12 @@ is (
    Scaffold::Utils::print_template("$dir/data/templates","perl","script"),
    "1",
    "print_template works"
-);
+),
+is (
+   Scaffold::Utils::print_template("$dir/data/templates","perl","filter"),
+   "1",
+   "print_template works"
+),
+;
 
 done_testing();
