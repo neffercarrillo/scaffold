@@ -1,0 +1,11 @@
+#!/usr/bin/perl
+
+use strict;
+use warnings;
+
+sub main {
+    print "Hello!\n";
+}
+
+exit(main(@ARGV));
+
